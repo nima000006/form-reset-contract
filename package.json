@@ -1,0 +1,26 @@
+{
+  "name": "form-reset-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build && node scripts/offline.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/contract.test.ts",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "esbuild": "^0.27.0"
+  }
+}
